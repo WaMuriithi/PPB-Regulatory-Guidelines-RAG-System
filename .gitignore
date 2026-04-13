@@ -4,5 +4,5 @@ config.py
 venv/
 utils/
 data/vectorstore/
-data/vectorstore/index.faiss
-data/vectorstore/index.pkl
+*.faiss
+*.pkl
