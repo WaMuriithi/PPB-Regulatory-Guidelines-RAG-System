@@ -1,2 +1,0 @@
-data/vectorstore/index.faiss filter=lfs diff=lfs merge=lfs -text
-data/vectorstore/index.pkl filter=lfs diff=lfs merge=lfs -text
